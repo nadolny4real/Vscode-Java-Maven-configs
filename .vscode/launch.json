@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch MainApp",
+      "request": "launch",
+      "mainClass": "com.exemplo.app.MainApp",
+      "projectName": "java21-javafx-sqlite"
+    }
+  ]
+}

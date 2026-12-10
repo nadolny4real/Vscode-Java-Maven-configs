@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Maven: clean",
+      "type": "shell",
+      "command": "mvn -B clean",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Maven: compile",
+      "type": "shell",
+      "command": "mvn -B -DskipTests compile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$maven"
+    },
+    {
+      "label": "Maven: package",
+      "type": "shell",
+      "command": "mvn -B -DskipTests package",
+      "group": "build",
+      "problemMatcher": "$maven"
+    },
+    {
+      "label": "JavaFX: run",
+      "type": "shell",
+      "command": "mvn -B javafx:run",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
